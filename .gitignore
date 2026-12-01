@@ -1,0 +1,7 @@
+# game files and builds never go in this repository
+*.iso
+*.pck
+*.exe
+*.dll
+*.zip
+__pycache__/
