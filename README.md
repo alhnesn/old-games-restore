@@ -8,6 +8,7 @@ This repository contains only the patch scripts. No game files are included.
 | Game | Engine | Status | Download (original disc + restored build) |
 |---|---|---|---|
 | [Dino](dino/) (RHEMA Digital, 2007; Habertürk CD, 2012) | DarkBASIC Professional | done | [Internet Archive](https://archive.org/details/dino-haberturk-restored) |
+| [Team Hot Wheels: Night Racer - Dockyard Destruction](hotwheels/) (Upfront Promotions, 2013; Nesquik CD) | Adobe Director 11.5 + Shockwave 3D | done | [Internet Archive](https://archive.org/details/hot-wheels-night-racer-nesquik-restored) |
 
 More games will follow.
 
@@ -38,6 +39,30 @@ Details, with addresses and how each problem was found: [dino/README.md](dino/RE
    ```
 
 The installed copy is not changed; the restored game is written to `-Out`. Start it with `Start.exe`.
+
+## Team Hot Wheels: Night Racer
+
+What the patches fix:
+
+- Crash a few seconds after start on current NVIDIA drivers (buffer overflow in the 3D engine inside `NightRacer.exe`).
+- Full screen at the desktop resolution: the game asked for an 800×600 mode at the monitor's refresh rate,
+  which does not exist on current screens, and ended up in the top-left corner.
+- The full-screen/window button makes a real centred 4:3 window; you can switch during a race.
+- Widescreen races: wider 3D view, HUD at the screen edges, end-of-race fade over the whole width.
+- Sharp at display scaling above 100 % (DPI-aware manifest).
+
+Details: [hotwheels/README.md](hotwheels/README.md).
+
+### Build it yourself
+
+1. Install Python 3 and download [ProjectorRays](https://github.com/ProjectorRays/ProjectorRays/releases).
+2. Run, in Windows PowerShell (`-Source` is the disc drive, the disc's `.iso`, or a folder with its files):
+
+   ```powershell
+   .\hotwheels\build-hotwheels.ps1 -Source "E:\" -Out "C:\Games\Hot Wheels Night Racer" -ProjectorRays "C:\Tools\projectorrays.exe"
+   ```
+
+Start it with `NightRacer.exe`.
 
 ## License
 
