@@ -8,7 +8,7 @@ This repository contains only the patch scripts. No game files are included.
 | Game | Engine | Status | Download (original disc + restored build) |
 |---|---|---|---|
 | [Dino](dino/) (RHEMA Digital, 2007; Habertürk CD, 2012) | DarkBASIC Professional | done | [Internet Archive](https://archive.org/details/dino-haberturk-restored) |
-| [Team Hot Wheels: Night Racer - Dockyard Destruction](hotwheels/) (Upfront Promotions, 2013; Nesquik CD) | Adobe Director 11.5 + Shockwave 3D | done | [Internet Archive](https://archive.org/details/hot-wheels-night-racer-nesquik-restored) |
+| [Team Hot Wheels: Night Racer - Dockyard Destruction](hotwheels/) (Upfront Promotions, 2013; Nesquik CD) | Adobe Director 11.5 + Shockwave 3D | done | [Internet Archive](https://archive.org/details/hot-wheels-night-racer-dockyard) |
 
 More games will follow.
 
